@@ -21,14 +21,20 @@ using my DSL.
 ## Implementation plan
 Here is my proposed schedule for my project:
 
-[Oct 26 - Nov 2] Finding a host language & writing sample programs in a different language of my domain
-[Nov 3-6] Creating a well-developed language design, elaborating on syntactic details
-[Nov 7-13] Implementing parser and semantics
-[Nov 14-20] Improving parser and semantics and creating rigorous tests
+[Oct 26 - Nov 2] Finding a host language & writing sample programs in a different language of my domain  
+
+[Nov 3-6] Creating a well-developed language design, elaborating on syntactic details  
+
+[Nov 7-13] Implementing parser and semantics  
+
+[Nov 14-20] Improving parser and semantics and creating rigorous tests  
+
 [Nov 21-27] Writing sample programs with my DSL and ensuring all basic features are working,
-also implement extra features if time permits
-[Nov 28 - Dec 2] Testing with users and making modifications
-[Dec 3-9] Writing documentation
+also implement extra features if time permits  
+
+[Nov 28 - Dec 2] Testing with users and making modifications  
+
+[Dec 3-9] Writing documentation  
 
 ## Contingency plan
 Judging from my experience with Picobot, I may spend a long time trying to figure out 

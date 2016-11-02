@@ -1,3 +1,7 @@
-Critique by: _replace with your name_
+Critique by: Woky Park
 
-_replace with critique_
+Like many of us, it seems like you haven't found some definite guidelines as how to evaluate your DSL. You mentioned in your Project Plan that you would like to see someone without prior programming experience become comfortable creating animations in your DSL within an hour. While this seems like a very reasonable idea, I think you may benefit from setting out some specifics such as when this evaluation will happen with who, if the result will be included in your final presentation, and how, if it is. I also believe having a checklist that lists all the basic features and stretch goals may be useful, because from my previous experiences, it is possible for one to accidentally go off track and spend too much time focusing on unnecessary features. This list will also help you, in the end, evaluate if your DSL has been built as the language you initially aimed for.
+
+Your implementation plan as of now assigns about two weeks to testing, one from Nov 14th and the other from Nov 28th. If I remember correctly, you mentioned, in class, that you might spend more time implementing than initially planned. I agree with you on this, and believe it may be better if you allow more time for the implementation, and maybe do testing little by little every week or every other week. 
+
+Lastly, have you made any progress in researching about parser generators? It sounded really useful if they are capable of doing what they sound like they should do. If you end up using C or C++, there's another parser generator called Lemon (http://www.hwaci.com/sw/lemon/lemon.html). 

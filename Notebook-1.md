@@ -42,6 +42,7 @@ can also consult my peers and Prof. Ben.
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
+
 I wouldn't say it's an issue at this point, but the most pressing item on my 
 agenda is beginning to work with my parser generator and figure out what kinds 
 of limitations there will be. As I mentioned above, I'm uncertain about how to 
@@ -50,6 +51,7 @@ attempted it yet.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+
 I may have already asked my critique partners, but I'd like to ask if they have 
 any experience with parser generators (ideally with Java) and see if they have 
 any particularly good resources for learning how to use them or if they can address 
@@ -57,6 +59,7 @@ my concerns about error-handling.
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
 I spent around 8 hours on the project this week, but I felt like most of the time 
 was spent looking at documentation and scouring forums. It feels like a slow moving 
 process at this point so I hope I can get some more tangible outputs for this upcoming 

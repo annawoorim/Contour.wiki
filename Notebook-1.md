@@ -1,14 +1,20 @@
 # Design notebook entry
 
 ## Last week's critique
+I agreed with Woky's comment about coming up with more definitive evaluation 
+guidelines. Because I'm focused on language design and implementation, I haven't 
+given much thought to the evaluation aspect yet. But it's definitely something I 
+need to think more about once I have a working implementation. In addition, based 
+on our discussion in class, I'll definitely need to allot more time in my project 
+schedule for implementation. 
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+I also appreciated Woky's comment about considering how to present the coordinate 
+system to the user in an intuitive way. Because I'm used the Java's coordinate 
+system, I assumed it wouldn't be a big deal for the user. However, because other 
+coordinate systems, such as ones used in mathematics, are different, I definitely 
+should have some way of clarifying this to the users (who I'm assuming don't have 
+any programming experience). This is something I'll consider more after language 
+implementation.
 
 ## Description
 

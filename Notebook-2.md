@@ -75,6 +75,7 @@ manner:
 parsed into an "else if" statement, since "else" isn't a valid start of a line 
 in Scala.
 * I then tried writing rules using pattern-matching:
+```
     var x, y: Float = 200
     point(x,y)
 
@@ -84,6 +85,7 @@ in Scala.
     case c if(x>200 && y==300) => x-=1
     case d if(x==200 && y>220) => y-=1
     }
+```
 * This was probably better Scala form anyways, but it didn't solve my problem. 
 I still wouldn't be able to parse a rule written in my DSL into individual case 
 statements because, again, "case" isn't a valid start of a line in Scala.
@@ -94,6 +96,7 @@ creating my own if/else methods) and converting my rules using this. However,
 before trying this, I decide to brainstorm a little more about a different way 
 I could write "rules" in Scala.
 * Then, I realized I could animate a line exclusively using if statements!
+```
     var x, y: Float = 200
     point(x,y);
     
@@ -124,6 +127,7 @@ I could write "rules" in Scala.
     }
     if(rule4 == 80)
         start5 = true
+```
 * This is by far the clunkiest way to implement line animations in Scala, but 
 it happened to be the best representation that my DSL could be parsed into. Now, 
 each rule written in my DSL could validly be parsed into two "if" statements in 

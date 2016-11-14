@@ -1,3 +1,6 @@
-Critique by: _replace with your name_
+Critique by: Justin Chan
 
-_replace with critique_
+* I definitely agree that working with parser generator seems to be the most pressing issue for your project because it will determine what sort of limitations there are for your language. 
+* I was a little confused about the high-level overview of your language. You mentioned that the text file of code written by the user will be parsed into Java code by JavaCC and then executed as a Java applet to display the 2D animation. Where does the Processing come in? Are you using Processing to test out sample programs for now or will it be used as the final step in the compiling of your language?
+*  From reading your sample computations, there seems to be strong similarities between your DSL and Context-Free - Rules and the ability to repeat and nest them as well as the GUI you envision as the reach goal - so it may be helpful to look at their source code (https://github.com/MtnViewJohn/context-free). Although the bulk of it is written in C++, it may be helpful for things like how to generate error messages in a GUI etc.  
+* One question I have for the syntax is what the values within the parentheses of Weight() and Speed() correspond to? Is the value for Weight something like the number of pixels in a particular line and one for Speed the number of pixels drawn in a second? 

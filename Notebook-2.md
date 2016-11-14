@@ -1,5 +1,8 @@
 # Design notebook entry
 
+![Scala Meme](https://i.imgflip.com/12llwx.jpg)
+Basically how I felt this week.
+
 ## Last week's critique
 I have not received a written critique yet. However, following conversations 
 with my critique partners last week, I significantly changed my implementation 
@@ -20,7 +23,9 @@ animations in Scala and also be able to parse my DSL using Scala.
 TL;DR I'm implementing my language in Scala now.
 
 ## Description
-I spent about a third of my time this week rewriting (sample animations)[www.google.com] in 
+
+### Writing example programs in Scala
+I spent about a third of my time this week rewriting [sample animations](https://github.com/annawoorim/Line-Animation-DSL/tree/master/Example%20Line%20Animations) in 
 Scala using the Processing library. This was somewhat of a challenge in itself 
 because I realized I'm still a noob when it comes to Scala. However, this was 
 an important exercise for me because I realized how freaking tedious it is to 
@@ -29,14 +34,24 @@ a need for my DSL!
 
 Also, after a process of trial and error as well as sifting through probably 
 all the documentation that exists for this domain, I realized that there are 
-a handful of different ways that animations can be programmed. 
+a handful of different ways that animations can be programmed. Initially, I 
+used a series of conditional (if-else) statements for animating the line. 
+However, I ran into problems with this as I was implementing an internal 
+representation for my DSL, so I went back and experimented with different 
+ways of representing this same information. For a while, I tried different 
+variations of pattern-matching, but ultimately I went back to using 
+conditional statements. However, in this case, I exclusively used "if" 
+statements (and no "else" statements). I'll explain why this ended up being 
+necessary in the next section!
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+### Implementing the language
+I didn't think the language implementation process would be as slow-moving as 
+it was this week. But I think this speaks to the relative lack of documentation 
+of my domain and, subsequently, the real use that my language could have. At 
+this point, I feel like it'll be valuable not only to share my language with the 
+community but also to compile my experiences and create documentation on the 
+different ways to animate a continuous line in Processing (turns out there are a 
+lot of horrifically tedious ways - but it's possible nonetheless!). 
 
 ## Questions
 

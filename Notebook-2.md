@@ -1,6 +1,7 @@
 # Design notebook entry
 
 ![Scala Meme](https://i.imgflip.com/12llwx.jpg)
+
 Basically how I felt this week.
 
 ## Last week's critique

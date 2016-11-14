@@ -141,6 +141,7 @@ language implementation before Wednesday's class.
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
+
 As described above, my biggest issue was with finding an ideal way of writing rules 
 for animation in Scala, and being able to parse rules written in my DSL into these 
 Scala rules. I'm hoping I solved this issue, but I'm still in the process of finishing 
@@ -148,12 +149,14 @@ my intermediate representation.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+
 I didn't really spend any time on re-evaluating my language syntax this week, since 
 I was so caught up in trying to get an implementation done. So I'd like to go over 
 my proposed syntax with my critique partners and see what they think!
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
 I spent around 12 hours on the project this week. I'd say around 4 hours was spent 
 on writings sample animations in Scala, 8 hours was spent on language implementation 
 (mostly trying to find a solution to the issue mentioned above).

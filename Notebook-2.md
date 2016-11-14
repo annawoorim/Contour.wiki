@@ -58,6 +58,7 @@ My biggest effort this week was in trying to create an internal representation f
 my DSL. The main problem that I ran into is outlined below.
 * I had initially written "rules" in Scala for animating a line in the following 
 manner:
+```
     var x, y: Float = 200
     point(x,y)
 
@@ -69,6 +70,7 @@ manner:
       x-=1
     else if(x==200 && y>220) 
       y-=1
+```
 * However, I couldn't think of a reasonable way for a rule in my DSL to be 
 parsed into an "else if" statement, since "else" isn't a valid start of a line 
 in Scala.

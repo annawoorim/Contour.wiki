@@ -8,5 +8,5 @@ Critique by: Woky Park
 
 * I noticed that you haven't written any comments in your code yet, which is fine since we are still at the beginning of the implementation process. But in the future, as the number of lines increases, it might get confusing which is for what without the comments. 
 
-* I'm not sure at all if this library/framework is similar to any part of your DSL. But just in case it helps as a reference, here's a 2D game development library for Scala.
+* Lastly, I'm not sure at all if this library/framework is similar to any part of your DSL. But just in case it helps as a reference, here's a 2D game development library for Scala.
 https://github.com/samskivert/wiggle

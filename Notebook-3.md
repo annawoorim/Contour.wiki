@@ -15,6 +15,25 @@ Finally, I've added comments to most of my code now and made it a lot more reada
 
 ## Description
 
+I completed the first iteration of my DSL implementation this week. I finished 
+the [intermediate representation](https://github.com/annawoorim/Line-Animation-DSL/blob/master/LineAnimate/src/main/scala/lineAnimate/RulesIR.scala) early this week and then finished the [parser 
+implementation](https://github.com/annawoorim/Line-Animation-DSL/blob/master/LineAnimate/src/main/scala/lineAnimate/Parser.scala). I ran some tests to make sure both the intermediate representation 
+and the parser was working correctly, though I plan to go back and test this 
+more rigorously. 
+
+The biggest challenge this week was getting my program to run from the command 
+line. It took some effort to familiarize myself with sbt and get my program 
+configured correctly. I tried to mimic the piconot implementation, but ran into 
+some issues since I needed to configure my program within both the Scala and 
+Processing framework. In particular, I spent a lot of time reading through 
+documentation about PApplet, which is a special type of Java program used as the 
+window for Processing. 
+
+Ultimately, I got the programs to run from the command line! Sample animations from 
+user testing can be found [here](https://github.com/annawoorim/Line-Animation-DSL/tree/master/LineAnimate/resources).
+
+
+
 **TODO:** Fill in this part with information about your work this week:
 important design decisions, changes to previous decisions, open questions,
 exciting milestones, preliminary results, etc. Feel free to include images

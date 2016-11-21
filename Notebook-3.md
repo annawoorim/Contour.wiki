@@ -29,27 +29,41 @@ Processing framework. In particular, I spent a lot of time reading through
 documentation about PApplet, which is a special type of Java program used as the 
 window for Processing. 
 
-Ultimately, I got the programs to run from the command line! Sample animations from 
-user testing can be found [here](https://github.com/annawoorim/Line-Animation-DSL/tree/master/LineAnimate/resources).
+Ultimately, I got the programs to run from the command line! I had a friend try 
+writing programs in the language and was able to get some helpful feedback (described 
+in more detail in the [milestone](https://github.com/annawoorim/Line-Animation-DSL/wiki/Preliminary-evaluation)). Sample animations from user testing can be found [here](https://github.com/annawoorim/Line-Animation-DSL/tree/master/LineAnimate/resources).
 
-
-
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+_Still image of a spiral animation. It would be nice to figure out how to embed the 
+animated version!_
+![spiral](https://github.com/annawoorim/Line-Animation-DSL/blob/master/Example%20Line%20Animations/animation%20pictures/spiral.png?raw=true)
 
 ## Questions
 
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
-
+At this point, I am mostly looking to extend the language with a few more features 
+that let's the user customize the animations more and reduce the amount of repeated 
+code. However, one thing that I want to look more into and get advice on is how to 
+implement a simple GUI through which a user could run their animations. Right now, 
+the user has to run the program through the command line, which isn't very friendly 
+for people without prior programming experience. If this is something that doesn't 
+require too much implementation effort, I might consider prioritizing this before 
+extending the language.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+As I mentioned above, one question I have is how to go about implementing a GUI 
+that the user could run programs with. If my critique partners have experience with 
+this, I would love any advice! I'd like to know how much implementation effort this 
+might require, so I can figure out if this is something I'd be able to complete before 
+the end of the semester.
+
+I'd also like to test my language again with my critique partners and receive more 
+feedback on it!
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+I spent around 10 hours on the project this week - around 5 hours working on the 
+intermediate representation and parser, and the other 5 hours configuring the 
+program to run from the command line.

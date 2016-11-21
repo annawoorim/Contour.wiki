@@ -1,14 +1,17 @@
 # Design notebook entry
 
 ## Last week's critique
+One minor but effective change I made based on the critique was having the 
+direction rules (Right, Left, Up, Down) be written as Right(50) rather than 
+Right:50. I definitely think this was a good call, and it's made my language 
+look more uniform and minimal.
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+A piece of feedback that I've received in my critique as well as user testing 
+was clarifying that the origin (0,0) is in the upper left corner of the animation 
+frame. I haven't yet clarified this in my instructions, but I plan on adding this 
+by my next language iteration.
+
+Finally, I've added comments to most of my code now and made it a lot more readable!
 
 ## Description
 
@@ -24,6 +27,7 @@ design process.
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
+
 
 **What questions do you have for your critique partners? How can they best help
 you?**

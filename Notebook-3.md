@@ -42,6 +42,7 @@ animated version!_
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
+
 At this point, I am mostly looking to extend the language with a few more features 
 that let's the user customize the animations more and reduce the amount of repeated 
 code. However, one thing that I want to look more into and get advice on is how to 
@@ -53,6 +54,7 @@ extending the language.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+
 As I mentioned above, one question I have is how to go about implementing a GUI 
 that the user could run programs with. If my critique partners have experience with 
 this, I would love any advice! I'd like to know how much implementation effort this 
@@ -64,6 +66,7 @@ feedback on it!
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
 I spent around 10 hours on the project this week - around 5 hours working on the 
 intermediate representation and parser, and the other 5 hours configuring the 
 program to run from the command line.

@@ -68,8 +68,8 @@ some of the methods in my main [LineAnimation class](https://github.com/annawoor
 ### What's left to accomplish before the end of the project?
 I'm aiming to implement the following features before the semester ends (in order of highest to 
 lowest priority):
-*Saving rule sets (allowing the user to store a set of rules as a variable, and being able to call                      this rule set more than once
-*Customizable features (line color/width/speed, background color)
-*Diagonal lines (in a way that isn't super tedious for the user)
-*Multiple animations (more than one line animating at a time)
-*Running animations from GUI rather than command line (need to talk more with Prof. Ben about this,                          if this is more feasible than I think it will be a higher priority)
+* Saving rule sets (allowing the user to store a set of rules as a variable, and being able to call                      this rule set more than once
+* Customizable features (line color/width/speed, background color)
+* Diagonal lines (in a way that isn't super tedious for the user)
+* Multiple animations (more than one line animating at a time)
+* Running animations from GUI rather than command line (need to talk more with Prof. Ben about this,                          if this is more feasible than I think it will be a higher priority)

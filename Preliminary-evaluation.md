@@ -52,6 +52,24 @@ to have a completed language implementation, I didn't get around to handling syn
 This is something I plan to work on a lot over the next week.
 
 ### Where did you run into trouble and why? For example, did you come up with some syntax                                that you found difficult to implement, given your host language choice? Did you want                                      to support multiple features, but you had trouble getting them to play well together?
+I initially had a bit of trouble figuring out the best representation for each animation 
+rule. Writing rules for line animations is incredibly tedious in Processing/Scala, but 
+there were a couple different ways of writing them. It took a while to figure out a 
+representation that my DSL could be parsed into. 
 
+It also took some work to figure out how to separate some of the code into different methods. 
+In particular, because the draw() method is called for every frame, I had to make sure not 
+to unnecessarily put code in this method and make the program less efficient.
+
+Finally, I had some trouble getting my program to run on the command line with sbt. Because 
+I had to stick with the Processing framework within Scala, I was limited in how I could modify 
+some of the methods in my main [LineAnimation class](https://github.com/annawoorim/Line-Animation-DSL/blob/master/LineAnimate/src/main/scala/lineAnimate/LineAnimation.scala).
 
 ### What's left to accomplish before the end of the project?
+I'm aiming to implement the following features before the semester ends (in order of highest to 
+lowest priority):
+*Saving rule sets (allowing the user to store a set of rules as a variable, and being able to call                      this rule set more than once
+*Customizable features (line color/width/speed, background color)
+*Diagonal lines (in a way that isn't super tedious for the user)
+*Multiple animations (more than one line animating at a time)
+*Running animations from GUI rather than command line (need to talk more with Prof. Ben about this,                          if this is more feasible than I think it will be a higher priority)

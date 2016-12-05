@@ -68,11 +68,13 @@ my week to this.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+
 If you have any advise on how to parse code between brackets and be able to somehow 
 save this code, let me know! Or if you have any advice on how to parse and save 
 variable-like elements in general!
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
 I spent around 5 hours on the project this week. Unfortunately I've been quite busy 
 with other projects, but I plan to devote the majority of this week to this project!

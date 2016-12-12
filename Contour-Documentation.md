@@ -2,7 +2,8 @@
 Every animation must have a Start(x,y), which specifies the x- and y-coordinate
 where the line begins.
 This is the (x,y) coordinate system that Contour uses:
-![Contour Coordinate System](https://github.com/annawoorim/Contour/blob/master/Resources/contour_coordinate_system.png?raw=true)
+
+<img src="https://github.com/annawoorim/Contour/blob/master/Resources/contour_coordinate_system.png?raw=true" alt="Contour Coordinate System" width= "300"/>
 
 # Rules
 A series of rules define the path of the line. These rules can be:

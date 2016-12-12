@@ -226,3 +226,70 @@ changing the coordinates is what causes the line to appear animated.
 
 # Evaluation
 
+## DSL-yness
+Contour is very domain specific! Even within the domain of animations, Contour is unique in that it focuses 
+solely on line animations. It is quite far from a general purpose language, as the syntax is very limited 
+and the output is unique.
+
+## What worked
+I'm really happy with how my language is so simple yet allows for the creation of endlessly complex 
+animations. I would say that many of the example animations I made are on the simpler end, so I'd love 
+to see the sorts of animations that others could make. I'm also happy that I was able to add customizable 
+properties like line thickness and color because even small changes like these lead to so many more 
+possibilities.
+
+## What could be improved
+Given more time, I really wish I was able to implement better error-checking. Right now, the error-checking 
+is very minimal, and I could see how a user (especially one that hasn't programmed before) could easily become 
+perplexed when a long and undecipherable error message comes up. I hope to work on addressing syntax errors more 
+effectively as well as implementing semantic error checks as well (i.e. to check whether a line is out of boundary).
+
+I also think my parser could be more concise. In a rush to finalize the language, I admittedly ignored some 
+good coding practices and have quite a few repeated lines of code that could be condensed into a single method. 
+I also might create a different superclass for the line and background properties, as this information is not 
+needed for the animation of the line and it would be more clear to separate different kinds of rules.
+
+I am also determined to eventually implement a RuleList data structure mentioned in the language design 
+section. This is a really important feature that would allow the user to have a much more productive experience, 
+as they wouldn't need to tediously repeat lines of code. I spent quite a bit of time trying to implement this 
+feature, but had trouble figuring out how to parse and save a RuleList. 
+
+Down the line, I'd like to implement a feature that allows multiple lines to be animated at once. This 
+would allow cool mirroring and repeated animation effects and more complex animations in general!
+
+Finally, a distant goal I have is to create an IDE for Contour that makes running animations more seamless.
+
+## Evaluation methods
+The most important tool I used for evaluating my language was simply having my peers use it. In particular, 
+I tested Contour with people ranging from having extensive programming experience to not having any prior 
+programming experience.
+
+From testing Contour with some of my DSL classmates as well as receiving feedback from my critique partners, 
+I was able to make minor modifications to the syntax that made the language much more cohesive, such as 
+changing all the rules to a parenthesis format (i.e. Right(10), Color(blue), Size(500,500), etc.). I was 
+also given feedback to clarify the coordinate system that the lines follow, which spurred me to create the 
+[diagram](https://github.com/annawoorim/Contour/raw/master/Resources/contour_coordinate_system.png?raw=true) in the documentation.
+
+From testing Contour with my friends without programming experience, I learned that it was necessary to 
+really clarify the process of running animations on the command line as well as installing the language 
+itself. Therefore, I ended up creating a (hopefully) comprehensive [guide](https://github.com/annawoorim/Contour/wiki/Contour-Guide) that non-CS folks could easily 
+understand!
+
+## Difficulties
+As I mentioned in the previous section on Execution, I initially had a bit of trouble figuring out the 
+best representation for each animation rule. Writing rules for line animations is incredibly tedious in 
+Processing/Scala, but there were a couple different ways of writing them. It took a while to figure out a 
+representation that my DSL could be parsed into.
+
+It also took some work to figure out how to separate some of the code into different methods. In particular, 
+because the draw() method is called for every frame, I had to make sure not to unnecessarily put code in this 
+method and make the program less efficient.
+
+A feature I continue to have trouble with is implementing the RuleList data structure that I mentioned 
+throughout this writeup. For some reason, I wasn't able to find super clear documentation on Scala's parser 
+combinators, and therefore, I had trouble figuring out seemingly simple things such as parsing lines into 
+strings and numbers. I am still open to suggestions on documentation on parser combinators!
+
+Finally, I had some trouble getting my program to run on the command line with sbt. There were a few different 
+files I had to configure to get sbt to work with Contour, and it was only after a few hours of looking at sbt 
+documentation and responses on Stack Overflow that I was finally able to get animations running with sbt!

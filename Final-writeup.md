@@ -101,7 +101,7 @@ The output of the program is a Java app that displays the resulting line animati
 Users are notified of all errors on the command line (where they run the animations). 
 
 One kind of error that would inevitably occur is a syntax error. For example, if a user forgot to add a 
-parenthesis at the end of a rule, like "Right(10", the user will be notified in the command line that a ")"  
+parenthesis at the end of a rule, like "Right(10", the user will be notified in the command line that a ")" 
 was expected at that line. In addition, if the user writes a rule with an invalid parameter, such as 
 "Right(hello)", then the user will be notified with "failure: invalid rule" for that line. The program will 
 not run.

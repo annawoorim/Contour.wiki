@@ -14,9 +14,9 @@ process may seem too arduous to learn.
 
 Contour is a great language for beginners in animation and programming because it allows for the 
 creation of a complex and interesting output with just a small set of commands. However, even 
-seasoned animators and programmers may benefit from Contour because of its domain specificity since  
+seasoned animators and programmers may benefit from Contour because of its domain specificity since 
 there are not many (if any) tools focused on line animation. Contour allows for quick generation of   
-animations as well as quick modifications - all it takes is changing a short line of code!  
+animations as well as quick modifications - all it takes is changing a short line of code! 
 
 # Language Design Details
 ### Writing a program
@@ -55,7 +55,7 @@ the next rule, Down(10), is executed. When Down(10) is finished executing, then 
 so forth.
 
 At the moment, Contour does not support any data structures. However, I have been working on implementing 
-a data structure called "RuleList", which would allow the user to store a set of rules so that repeating   
+a data structure called "RuleList", which would allow the user to store a set of rules so that repeating 
 animations can be called more concisely. For example, if a user wanted to create a simple square animation, 
 they could define a RuleList such as:
 ```

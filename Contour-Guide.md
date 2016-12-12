@@ -4,4 +4,4 @@
 
 [Documentation](https://github.com/annawoorim/Contour/wiki/Contour-Documentation)
 
-[Example Animations]()
+[Example Animations](https://github.com/annawoorim/Contour/wiki/Example-Animations)

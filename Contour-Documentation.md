@@ -1,0 +1,41 @@
+# Start
+Every animation must have a Start(x,y), which specifies the x- and y-coordinate
+where the line begins.
+This is the (x,y) coordinate system that Contour uses:
+![Contour Coordinate System](https://github.com/annawoorim/Contour/blob/master/Resources/contour_coordinate_system.png?raw=true)
+
+# Rules
+A series of rules define the path of the line. These rules can be:
+```
+// Perpendicular Lines
+Right(n)
+Down(n)
+Left(n)
+Up(n)
+
+// Diagonal Lines
+RightDown(n) or DownRight(n)
+RightUp(n) or UpRight(n)
+LeftDown(n) or DownLeft(n)
+LeftUp(n) or UpLeft(n)
+```
+Where n is the number of pixels the line will be extended.
+
+# Properties
+The following properties of the line and background can be customized:
+```
+// Line Properties
+Color(color) // red, orange, yellow, green, blue, purple, black, white, or grey
+Width(width) // small, medium, or large
+Speed(speed) // slow, medium, or fast
+
+// Background properties
+Background(color) // red, orange, yellow, green, blue, purple, black, white, or grey
+Size(x,y) // x is the width in pixels, y is the height in pixels
+```
+
+# Comments
+Use // to comment:
+```
+// This is a comment!
+```

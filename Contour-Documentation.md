@@ -9,7 +9,7 @@ This is the (x,y) coordinate system that Contour uses:
 A series of rules define the path of the line. These rules can be:
 ```
 // Perpendicular Lines
-Right(n)
+Right(n) // n is the number of pixels the line will be extended
 Down(n)
 Left(n)
 Up(n)
@@ -20,7 +20,6 @@ RightUp(n) or UpRight(n)
 LeftDown(n) or DownLeft(n)
 LeftUp(n) or UpLeft(n)
 ```
-Where n is the number of pixels the line will be extended.
 
 # Properties
 The following properties of the line and background can be customized:

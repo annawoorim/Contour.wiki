@@ -1,7 +1,7 @@
-[Running an animation]()
+[Running an animation](https://github.com/annawoorim/Contour/wiki/Running-an-animation)
 
-[Creating your first animation]()
+[Creating your first animation](https://github.com/annawoorim/Contour/wiki/Creating-your-first-animation)
 
-[Documentation]()
+[Documentation](https://github.com/annawoorim/Contour/wiki/Contour-Documentation)
 
 [Example Animations]()

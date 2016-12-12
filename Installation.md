@@ -13,8 +13,10 @@ For Macs, the easiest way to install Java 8 and sbt is through [Homebrew](http:/
 ### Install Homebrew
 In order to get Homebrew, you'll need to open Terminal. 
 
-In Terminal (which should look something like [this]), paste in the following command:  
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+In Terminal, paste in the following command:  
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 Wait patiently until Terminal tells you the installation has completed :)
 

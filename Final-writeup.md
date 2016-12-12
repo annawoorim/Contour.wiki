@@ -150,12 +150,79 @@ Animations written in Contour can be found [here](https://github.com/annawoorim/
 
 # Language Implementation
 ### Host Language 
+I used Scala along with the core Processing library. Initially, I had planned to used Java as the host 
+language, since it is the host language of Processing, along with a Java parser generator. I knew I wanted to 
+use Processing from the beginning because it made it provided an existing framework for creating animations, 
+rather than having to create them completely from scratch. At first, it seemed like the only options for 
+writing Processing code outside of the Processing IDE was in Java or Python. However, after some searching 
+on the web, I discovered a way to import the Processing library into Scala. 
 
-### Contour External DSL Architecture
+Even though Scala is still a pretty new language for me, I had become somewhat familiar with the parser 
+combinators. Because using Scala's parser combinators would allow the language to be much more easily 
+extensible over using a Java parser generator, I decided to use Scala as the main host language. In 
+particular, it was important for me to use a language that would allow for the implementation of data 
+structures, and this seemed to be quite difficult using a parser generator. Although the data structure 
+implementation is still in progress, I'm glad I decided to use Scala because I know it can be used to 
+eventually implement data structures and other more complex features.
+
+### External DSL 
+Contour is an external DSL. This was important to me because I really wanted Contour to be accessible 
+to those who had never programmed before, and an internal DSL would undoubtedly be more intimidating to 
+first time programmers. Users can write a Contour program in a simple text file, which most people have 
+created and worked with before. However, it is a bit complicated at first to learn how to run Contour 
+programs in Terminal. Therefore, in a future version of the language, I'd like to create a nice IDE, 
+similar to the Processing IDE, that allows the user to run the program using a simple GUI interface.
+
+### Architecture
+The most important component of the language architecture is the middle, which is the part that 
+translates the user's Contour programs into a Scala program that can be run as a Java application. 
+Contour programs are parsed into a list of rules in an Intermediate Representation. Then, these rules 
+are transferred into Scala code and called in a Scala class with predefined methods from the core Processing 
+library. Finally, the Scala code is compiled into Java bytecode, which is then executed as Java application 
+which displays the resulting animation.
 
 #### Parsing
+The [Parser](https://github.com/annawoorim/Contour/blob/master/Contour/src/main/scala/contour/Parser.scala) essentially takes in a Contour program as a string and converts it into a list of different 
+"rules". Rules can define a property of the line, a property of the background, the start coordinate of a line, 
+or, most importantly, the next direction the line will extend into. The first three types of rules are called in 
+reverse order, meaning that if there are conflicting properties or start coordinates, the latest ones written in 
+the code will be reflected in the animation. However, for the last type of rule, which determines the next direction 
+the line will move in and how far it will move, rules will be called in the order they are written. 
+
 #### Intermediate Representation
+The [Intermediate Representation](https://github.com/annawoorim/Contour/blob/master/Contour/src/main/scala/contour/RulesIR.scala), or IR, allows a contour program to be represented in Scala. 
+In order to construct the IR, I made several case classes for the different types of rules which extended 
+the superclass, RulesIR. This allowed methods to be invoked on different types of rules, which was important 
+because each step of an animation required information on all of the different types of rules. However, it was 
+important to separate represent different types of rules as different case classes because it allowed the code 
+to be much more readable and modifiable.
+
 #### Execution
+In order to implement the state machine for generating animations, I had to figure out a way to convert 
+Contour code into imperative statements in Scala. This proved to be the most difficult part of the 
+implementation process because there were so many ways to write the same animation in Scala. However, I was 
+quite restrained by having to eventually call the bulk of the Scala code into the [draw() method (https://processing.org/reference/draw_.html) from the 
+Processing library. The code in the draw() method continually executes in a loop until the program is stopped. 
+This method is where the animation magic happens. However, because of its continual execution, it was hard 
+to keep track of several different rules that were only supposed to be called once. 
+
+At first, I translated Contour direction rules (i.e. rules like Right, Left, Up, Down) into a series of 
+if-else statements in the draw() method. However, this ended up becoming too complicated too quickly, and 
+it was difficult to make sure all of the else statements were being called when they were supposed to. In 
+addition, there was no way of creating "stand-alone" else statements, since a statement cannot begin with 
+"else" in Scala. This ended up being a semantic barrier for translating Contour code into Scala code.
+
+Therefore, I had to come up with a different technique for generating statements, and I ended up with a 
+technique that involved two arrays, one that kept track of the number of coordinates a line moved during 
+the execution of a rule, and one that determined whether or not the next rule should be executed. Using this 
+information, I was able to generate a single if statement for each rule. These if statements are then called 
+in the draw() method, which allows for the animation to happen.
+
+Whereas in Contour, the user can simply tell a line to extend in different directions, in Scala, it is 
+necessary to keep track of the position of the line at all time and to make sure the end point of the 
+line is updated correctly. Rules in Contour make it easier to understand how a line is being modified, 
+whereas in Scala, it is necessary to keep track of the current coordinates of the line at all times, since 
+changing the coordinates is what causes the line to appear animated.
 
 # Evaluation
 

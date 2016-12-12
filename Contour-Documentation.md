@@ -32,6 +32,18 @@ Speed(speed) // slow, medium, or fast
 // Background properties
 Background(color) // red, orange, yellow, green, blue, purple, black, white, or grey
 Size(x,y) // x is the width in pixels, y is the height in pixels
+```  
+
+The default values for these properties are: 
+```
+// Line Properties
+Color(white)
+Width(medium) 
+Speed(medium) 
+
+// Background properties
+Background(black)
+Size(500,500)
 ```
 
 # Comments

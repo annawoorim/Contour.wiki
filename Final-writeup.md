@@ -18,7 +18,7 @@ seasoned animators and programmers may benefit from Contour because of its domai
 there are not many (if any) tools focused on line animation. Contour allows for quick generation of   
 animations as well as quick modifications - all it takes is changing a short line of code! 
 
-# Language Design Details
+# Language Design
 ### Writing a program
 The Contour Guide contains a [brief overview](https://github.com/annawoorim/Contour/wiki/Creating-your-first-animation) of how to write a program as well as more specific 
 [documentation details](https://github.com/annawoorim/Contour/wiki/Contour-Documentation).  

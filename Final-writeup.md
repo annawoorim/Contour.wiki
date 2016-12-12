@@ -149,6 +149,13 @@ tedious process than in Contour.
 Animations written in Contour can be found [here](https://github.com/annawoorim/Contour/wiki/Example-Animations)!
 
 # Language Implementation
+### Host Language 
+
+### Contour External DSL Architecture
+
+#### Parsing
+#### Intermediate Representation
+#### Execution
 
 # Evaluation
 

@@ -1,4 +1,3 @@
-# Running an animation
 In order to run an animation, open your computer's [command line](https://www.davidbaumgold.com/tutorials/command-line/).
 
 In the command line, navigate to the "Contour" directory. 

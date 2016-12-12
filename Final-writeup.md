@@ -201,7 +201,7 @@ to be much more readable and modifiable.
 In order to implement the state machine for generating animations, I had to figure out a way to convert 
 Contour code into imperative statements in Scala. This proved to be the most difficult part of the 
 implementation process because there were so many ways to write the same animation in Scala. However, I was 
-quite restrained by having to eventually call the bulk of the Scala code into the [draw() method (https://processing.org/reference/draw_.html) from the 
+quite restrained by having to eventually call the bulk of the Scala code into the [draw() method] (https://processing.org/reference/draw_.html) from the 
 Processing library. The code in the draw() method continually executes in a loop until the program is stopped. 
 This method is where the animation magic happens. However, because of its continual execution, it was hard 
 to keep track of several different rules that were only supposed to be called once. 

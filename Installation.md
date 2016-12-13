@@ -41,8 +41,7 @@ brew install sbt
 ### Install Java 8
 Download the Java SE Development Kit [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 For most Windows computers, you'll select Windows x64 under Java SE Development Kit 8u111.
-However, you can make sure which version of Windows your computer is running by following 
-the steps [here](https://support.microsoft.com/en-us/kb/827218).
+However, you can make sure which version of Windows your computer is running by following this [guide](https://support.microsoft.com/en-us/kb/827218).
 
 ### Install sbt
 Instructions on how to download sbt for different Windows machines can be found [here](http://www.scala-sbt.org/0.13/docs/Manual-Installation.html).

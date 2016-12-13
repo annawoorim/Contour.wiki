@@ -51,3 +51,7 @@ Use // to comment:
 ```
 // This is a comment!
 ```
+
+
+# Example Programs
+Confused? Uninspired? Check out these [sample programs](https://github.com/annawoorim/Contour/tree/master/Contour/example_animations) to get a sense of how to write a Contour program.  

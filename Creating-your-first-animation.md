@@ -12,4 +12,4 @@ Down(10)	// Extend line 10 pixels down
 Left(10)	// Extend line 10 pixels left
 Up(10)		// Extend line 10 pixels up
 ```
-Save the text file, and follow the [instructions](https://github.com/annawoorim/Contour/wiki/Running-an-animation) for running an animation!
+Save the text file in the format of your_animation_name.txt, and follow the [instructions](https://github.com/annawoorim/Contour/wiki/Running-an-animation) for running an animation!

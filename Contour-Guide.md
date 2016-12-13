@@ -1,8 +1,8 @@
 [Installation](https://github.com/annawoorim/Contour/wiki/Installation)  
 
-[Running an animation](https://github.com/annawoorim/Contour/wiki/Running-an-animation)
+[Creating your first animation](https://github.com/annawoorim/Contour/wiki/Creating-your-first-animation)  
 
-[Creating your first animation](https://github.com/annawoorim/Contour/wiki/Creating-your-first-animation)
+[Running an animation](https://github.com/annawoorim/Contour/wiki/Running-an-animation)
 
 [Documentation](https://github.com/annawoorim/Contour/wiki/Contour-Documentation)
 

@@ -2,7 +2,7 @@
 On the [Contour home page](https://github.com/annawoorim/Contour), simply click the green 'Clone or download' button and 
 click 'Download ZIP'. Once it downloads, unzip the folder! 
 
-If you **don't** have Java 8 or sbt, proceed to the instructions below.  
+If you **don't** have Java 8 and sbt, proceed to the instructions below.  
   
   
 

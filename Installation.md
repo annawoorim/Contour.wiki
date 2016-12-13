@@ -26,10 +26,14 @@ in your computer's search bar, and it should come up!_
 
 ### Install Java 8 and sbt
 In Terminal, paste in the following command to download Java:
-`brew cask install java`
+```
+brew cask install java
+```
 
 After that installation is complete, paste in the following command to download sbt:
-`brew install sbt`
+```
+brew install sbt
+```
 
 
 ## Windows Instructions

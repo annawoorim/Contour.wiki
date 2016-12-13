@@ -3,9 +3,6 @@ On the [Contour home page](https://github.com/annawoorim/Contour), simply click 
 click 'Download ZIP'. Once it downloads, unzip the folder! 
 
 If you **don't** have Java 8 and sbt, proceed to the instructions below.  
-  
-  
-
 
 ## Mac Instructions
 For Macs, the easiest way to install Java 8 and sbt is through [Homebrew](http://brew.sh/).
@@ -35,7 +32,6 @@ After that installation is complete, paste in the following command to download 
 brew install sbt
 ```
 
-
 ## Windows Instructions
 
 ### Install Java 8
@@ -44,4 +40,4 @@ For most Windows computers, you'll select Windows x64 under Java SE Development 
 However, you can make sure which version of Windows your computer is running by following this [guide](https://support.microsoft.com/en-us/kb/827218).
 
 ### Install sbt
-Instructions on how to download sbt for different Windows machines can be found [here](http://www.scala-sbt.org/0.13/docs/Manual-Installation.html).
+Instructions on how to install sbt can be found [here](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Windows.html). The easiest way to get sbt is through downloading the msi installer. 
